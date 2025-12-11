@@ -1,0 +1,51 @@
+body{
+    font-family: HYGothic;
+    margin-top: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("cloud.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+form{
+    background: #ffffffcd;
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.userpass{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"], input[type="password"]{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 93.5%;
+}
+
+a{
+    text-decoration: none;
+    color: #88c2cf;
+}
+
+button{
+    padding: 10px;
+    background-color: #88c2cf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+    button:hover{
+        transform: scale(1.03);
+    }

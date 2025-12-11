@@ -1,0 +1,46 @@
+header{
+    background-color: #ffffffd8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-family: HYGothic-Extra;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    font-family: HYGothic;
+    background-image: url("hourse.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.thingies{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    gap: 20px;
+    margin-top: 40px;
+}
+
+    .thingies img{
+        width: 350px; 
+        height: auto;
+        border-radius: 6%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        transition: 0.2s;
+    }
+
+        .thingies img:hover{
+            transform: scale(1.03)
+        }

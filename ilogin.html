@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Snipple</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <form id="login">
+            <h1>log in</h1>
+            <p>fill in this form to log into an account!</p>
+
+            <div class="userpass">
+                <label for="username"><b>username</b></label>
+                 <input type="text" placeholder="enter username" name="username" required>
+
+                <label for="password"><b>password</b></label>
+                <input type="password" placeholder="enter password" name="password" required>
+
+                <button type="submit">login!</button>
+
+                <label>
+                    <input type="checkbox" checked="checked" name="remember"> remember me
+                </label>
+            </div>
+            <div>
+                <span>forgot <b><a href="#">password?</a></b></span>
+            </div>
+
+            <br>
+
+            <div>
+                <span><b><a href="isignup.html">sign up</a> |    </b></span>
+                <span><b><a href="index.html">back</a></b></span>
+            </div>
+        </form>
+        <script>
+            document.getElementById('login').addEventListener('submit', function(event){
+            event.preventDefault();
+
+            window.location.href = 'index.html';
+            });
+        </script>
+    </body>
+</html>

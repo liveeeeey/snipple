@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Snipple</title>
+        <link rel="stylesheet" href="style4.css">
+    </head>
+    <body> 
+        <div class="journal">
+            <h1>journal entry</h1>
+
+            <div class="box">
+                <textarea id="entry" name="entry" rows="20" cols="110" placeholder="write about anything you want!"></textarea>
+            </div>
+
+            <div class="thingies1">
+                <b><a href="index.html">back</a></b>
+                <button id="save">save</button>
+            </div>
+        </div>
+        <script>
+            document.getElementById("save").addEventListener("click", function (){
+                let entrytext = document.getElementById("entry").value;
+
+                if (entrytext.trim() === ""){
+                alert("please write something!");
+                return;
+                }
+
+                let allentries = JSON.parse(localStorage.getItem("journalentries")) || [];
+
+                let newentry = {
+                text: entrytext,
+                date: new Date().toLocaleString()
+                };
+
+                allentries.push(newentry);
+                localStorage.setItem("journalentries", JSON.stringify(allentries));
+
+                alert("entry saved!");
+                window.location.href = "ientries.html";
+            });
+        </script>
+        </body>
+</html>

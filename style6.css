@@ -1,0 +1,50 @@
+body{
+    font-family: HYGothic;
+    margin: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("cloud.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.box{
+    background: #ffffffd8;
+    padding: 30px;
+    width: 500px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.entry{
+    background: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.entry:hover{
+    transform: scale(1.02);
+}
+
+.new{
+    color: #88c2cf;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.back{
+    margin-top: 15px;
+    display: inline-block;
+    color: #88c2cf;
+    text-decoration: none;
+}

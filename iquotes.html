@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Snipple</title>
+        <link rel="stylesheet" href="style5.css">
+    </head>
+    <body>
+        <div class="qqqq">
+            <div class="text">
+                <h1>quote of the day</h1>
+
+                <br>   
+
+                <p id="qotd" class="qotd"></p>
+                <p id="char" class="char"></p>
+
+                <br><br><br><br>
+                <b><a href="index.html">back</a></b>
+            </div>
+
+            <img id="charimg" class="charimg">
+        </div>
+        <script>
+            let quotes = [
+                {
+                    text: "the less you want, the more you love.",
+                    char: "snoopy",
+                    img: "snoopy.jpg"
+                },
+                {
+                    text: "awkward is my specialty.",
+                    char: "charlie brown",
+                    img: "charlie.jpg"
+                },
+                {
+                    text: "happiness is a warm puppy.",
+                    char: "lucy von pelt",
+                    img: "luvy.jpg"
+                },
+                {
+                    text: "no problem is so big or so complicated that it cannot be run away from!",
+                    char: "linus von pelt",
+                    img: "linus.jpg"
+                },
+                {
+                    text: "i think i’ve discovered the secret of life – you just hang around until you get used to it.",
+                    char: "sally ",
+                    img: "sally.jpg"
+                }
+            ];
+
+            let day = new Date().getDate();
+            let qotdData = quotes[day % quotes.length];
+
+            let qqqq = document.getElementById("qotd");
+            qqqq.textContent = qotdData.text;
+
+            let charName = document.getElementById("char");
+            charName.textContent = "- " + qotdData.char;
+
+            let charImg = document.getElementById("charimg");
+            charImg.src = qotdData.img;
+
+        </script>
+    </body>
+</html>

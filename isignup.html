@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Snipple</title>
+        <link rel="stylesheet" href="style3.css">
+    </head>
+    <body>
+        <form id="signup">
+            <h1>sign up</h1>
+            <p>fill in this form to create an account!</p>
+            
+            <div class="userpass">
+                <label for="email"><b>email</b></label>
+                <input type="text" placeholder="enter email" name="email" required>
+
+                <label for="username"><b>username</b></label>
+                <input type="text" placeholder="enter username" name="username" required>
+
+
+                <label for="password"><b>password</b></label>
+                <input type="password" placeholder="enter password" name="password" required>
+
+                <label for="password-repeat"><b>repeat password</b></label>
+                <input type="password" placeholder="repeat password" name="password-repeat" required>
+
+                <label>
+                    <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me
+                </label>
+
+                    <button type="submit">Sign Up</button>
+            </div>
+
+            <br>    
+
+            <div>
+                <span><b><a href="ilogin.html">log in</a> |</b></span>
+                <span><b><a href="index.html">back</a></b></span>
+            </div>
+
+            <p>by creating an account, you agree to our <b><a href="#">terms and privacy</a></b>!</p>
+        </form>
+        <script>
+            document.getElementById('signup').addEventListener('submit', function(event){
+            event.preventDefault();
+
+            window.location.href = 'index.html';
+            });
+        </script>
+    </body>
+</html>
